@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Přihláška draka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="background">
+  <header>
+    <h1>Přihláška do dračí soutěže</h1>
+  </header>
+
+  <main>
+    <form class="formular" action="#" method="post" enctype="multipart/form-data">
+      <label for="jmeno">Jméno draka*:</label>
+      <input type="text" id="jmeno" name="jmeno" required>
+
+      <label>Pohlaví:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="pohlavi" value="samec" required> Samec</label>
+        <label><input type="radio" name="pohlavi" value="samice"> Samice</label>
+      </div>
+
+      <label for="narozeni">Datum narození*:</label>
+      <input type="date" id="narozeni" name="narozeni" required max="2015-11-10">
+
+      <label for="barva">Barva šupin:</label>
+      <input type="color" id="barva" name="barva" value="#ff0000" style="width: 40px; height: 40px;">
+
+      <label for="osoby">Počet sežraných osob:</label>
+      <input type="number" id="osoby" name="osoby" min="0" max="1000">
+
+      <label for="ohen">Délka ohnivého dechu (m):</label>
+      <input type="range" id="ohen" name="ohen" min="0" max="100" value="50">
+
+      <label><input type="checkbox" name="certifikat" required> Mám certifikát nehořlavosti</label>
+
+      <label for="kod">Letový kód draka:</label>
+      <input type="text" id="kod" name="kod" pattern="[A-Z]{2}-[0-9]{1,7}[A-Z]" placeholder="např. CZ-48P" required>
+
+      <label for="obrazek">Obrázek draka:</label>
+      <input type="file" id="obrazek" name="obrazek" accept="image/*" required>
+
+      <label for="discipliny">Disciplíny:</label>
+      <select id="discipliny" name="discipliny" multiple size="3">
+        <option>Plivání ohně na cíl</option>
+        <option>Nejhlasitější řev</option>
+        <option>Let mezi sopkami</option>
+      </select>
+
+      <fieldset class="ucet">
+        <legend>Účet účastníka</legend>
+        <label for="email">Email (např: ohnivy@drak.cz)*:</label>
+        <input type="email" id="email" name="email" required placeholder="ohnivy@drak.cz">
+
+        <label for="heslo">Heslo*:</label>
+        <input type="password" id="heslo" name="heslo" required>
+      </fieldset>
+
+      <div class="buttons">
+        <button type="submit">Odeslat přihlášku</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+
+    <nav>
+      <a href="../html/index.html" class="button">Zpět na informace</a>
+    </nav>
+  </main>
+</body>
+</html>

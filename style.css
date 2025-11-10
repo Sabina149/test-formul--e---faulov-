@@ -1,0 +1,65 @@
+body.background {
+  background-image: url('https://images.unsplash.com/photo-1590608897129-79da98d1596f');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+}
+
+main {
+  margin: 20px auto;
+  width: 80%;
+  max-width: 900px;
+}
+
+.formular {
+  background-color: rgba(0, 0, 255, 0.8);
+  border: 3px solid black;
+  border-radius: 10px;
+  width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.ucet {
+  border: 2px solid #000;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.ucet legend {
+  color: #fff;
+  font-weight: bold;
+}
+
+.button, button {
+  background-color: #ffcc00;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover, button:hover {
+  background-color: #ffaa00;
+}
